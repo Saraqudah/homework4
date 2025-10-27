@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @font-face{font-family:fontOne;src: url(TitilliumWeb-Bold.ttf);}
+        *{
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            background-image:url(pic.jpg); 
+            width:100vw;
+            height:100vh;
+            background-size: cover;
+            justify-content: center;
+            display: flex;
+            align-items: center;
+        }
+        form{
+            width:350px;
+            background-color:rgba(206, 192, 192, 0.7);
+            text-align: center;
+            padding: 20px 20px;
+            border-radius: 10px;
+            color: white;     
+        }
+        h2{
+            color: black;
+            font-family:fontOne;
+            font-size: 30px;
+            margin-top: 30px;
+        }
+        .form-input{
+            display: flex;
+            font-size: 20px;
+            padding:5px;
+            align-items: center;
+    
+        }
+        input{
+            outline: none;
+            border: none;
+            border-radius:5px;
+            background-color:rgba(230, 207, 207, 0.6);
+            padding:10px;
+            width:100%;
+            height: 55px;           
+        }
+        .btn{
+            color: white;
+            background-color:rgb(13, 90, 87);
+            outline: none;
+            border: none;
+            padding: 10px 20px;
+            margin-top:25px;
+            width:95%;
+            height:50px;}
+
+        #chbox{
+                display:flex;
+                color: black;
+                align-items: center;
+                justify-content:flex-start;
+                gap: 5px;
+                text-align: left;
+                
+        }
+
+        #chbox input[type="checkbox"]{
+                width: 18px;
+                height: 18px;
+                
+        }
+        #FS{
+                display: flex;
+                color: blue;
+                font-size: 18px;
+                font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        #tow{
+                display: flex;
+                justify-content: space-between;
+                margin-top: 15px;
+                align-items: center;
+                font-size: 16px;
+                padding: 5px;
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form>
+            <h2>Account Login</h2>
+            <div class="form-input" style="margin-top: 20px;">
+                <input type="text" placeholder="User Name">
+
+            </div>
+            <div class="form-input">
+                <input type="password" placeholder="Password">
+
+            </div>
+            <button class="btn"><a href="#"></a>LOGIN</button>
+            <div id="tow">
+              <span id="chbox" > <input type="checkbox">remember me</span>
+              <span id="FS">Forgot Password?</span><a href="#"></a> </div>
+            
+        </form>
+        
+    </div>
+    
+    
+</body>
+</html>
